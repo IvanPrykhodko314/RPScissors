@@ -8,6 +8,7 @@ def game():
             saved_name = data[0]
             wins = int(data[1])
             losses = int(data[2])
+
     except (FileNotFoundError, IndexError, ValueError):
         saved_name = ""
         wins = 0
@@ -47,7 +48,6 @@ def game():
 
             with open("name.txt", "w") as f:
                 f.write(f"{name},{wins},{losses}")
-
         elif choice == "2":
             print(f"Record: {wins}W - {losses}L")
         elif choice == "3":
